@@ -74,6 +74,11 @@ button {
     font-family: "Norse-Bold";
 }
 
+.restaurantPoster {
+    display: flex;
+    justify-self: stretch;
+    border-radius: 36%;
+}
 
 footer {
     font-family: 'Sixty-Four';
