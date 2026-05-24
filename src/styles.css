@@ -70,14 +70,54 @@ button {
 .restaurantReason {
     display: flex;
     justify-content: space-around;
-    font-size: 23px;
+    font-size: 25px;
     font-family: "Norse-Bold";
 }
 
 .restaurantPoster {
     display: flex;
-    justify-self: stretch;
     border-radius: 36%;
+    margin: auto;
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    font-family: 'Norse-Bold';
+    font-size: 45px;
+    border-radius: 75px;
+    border-bottom: 2px;
+    border-top: 2px;
+    border-left: 2px;
+    border-right: 2px;
+    border-style: solid;
+    border-color: var(--text-dark);
+    margin: 25%;
+    padding-top: 4%;
+}
+
+.menu-text {
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+    width: 45%;
+    border-radius: 32%;
+}
+
+.contact-div {
+    font-family: 'Norse-Bold';
+    font-size: 36px;
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 footer {

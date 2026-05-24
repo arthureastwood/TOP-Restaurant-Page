@@ -1,11 +1,20 @@
 export const contactFunc = function(){
     const contactDiv = document.createElement('div');
     contactDiv.classList.add('contact-div');
+    const contactTextContainer = document.createElement('div');
+    const contactText = document.createElement('p');
+    const contactNum = document.createElement('p');
+    const contactEmail = document.createElement('p');
+    contactTextContainer.classList.add('contact-details');
     const contactDivText = "For any inquiries and feedback on your experience at Arthur's restaurant, reach out to us on:";
     const contactDivnum = "Tel: +1 4566 242 642";
     const contactDivemail = "Email: arthurest@hotmail.com";
-    contactDiv.append(contactDivText);
-    contactDiv.append(contactDivnum);
-    contactDiv.append(contactDivemail);
+    contactText.append(contactDivText);
+    contactNum.append(contactDivnum);
+    contactEmail.append(contactDivemail);
+    contactTextContainer.append(contactText);
+    contactTextContainer.append(contactNum);
+    contactTextContainer.append(contactEmail);
+    contactDiv.append(contactTextContainer);
     return contactDiv;
 };
